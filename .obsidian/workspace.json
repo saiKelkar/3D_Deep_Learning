@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_3D_Data_Representation_Structuration/3D Data Representation and Structuration.md",
+                "file": "01_Introduction_to_3D_Data_Science/Introduction to 3D Data Science.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3D Data Representation and Structuration"
+              "title": "Introduction to 3D Data Science"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "438e2e514aaed4e9",
@@ -187,16 +188,17 @@
   },
   "active": "6dd8ee198af1e1d9",
   "lastOpenFiles": [
+    "01_Introduction_to_3D_Data_Science/attachments/Pasted image 20250624231315.png",
+    "01_Introduction_to_3D_Data_Science/Introduction to 3D Data Science.md",
+    "01_Introduction_to_3D_Data_Science/attachments",
+    "04_3D_Data_Representation_Structuration/3D Data Representation and Structuration.md",
     "04_3D_Data_Representation_Structuration/Screenshot_2026-10-04_19-41-20.png",
     "04_3D_Data_Representation_Structuration/Screenshot_2026-10-04_19-32-21.png",
     "04_3D_Data_Representation_Structuration/Screenshot_2026-10-04_19-22-45.png",
     "04_3D_Data_Representation_Structuration/Screenshot_2026-10-04_18-29-00.png",
     "04_3D_Data_Representation_Structuration/Screenshot_2026-10-04_09-52-36.png",
     "11_3D_Building_Reconstruction_from_LiDAR_Data/3D Building Reconstruction from LiDAR Data.md",
-    "04_3D_Data_Representation_Structuration/3D Data Representation and Structuration.md",
     "11_3D_Building_Reconstruction_from_LiDAR_Data",
-    "Untitled",
-    "01_Introduction_to_3D_Data_Science/Introduction to 3D Data Science.md",
-    "01_Introduction_to_3D_Data_Science/Pasted image 20260227171719.png"
+    "01_Introduction_to_3D_Data_Science/attachments/Pasted image 20260227171719.png"
   ]
 }
